@@ -38,7 +38,7 @@ fabric/bccsp/utils/ecdsa.go
 1.6.1 bccsp\hashopts.go
 1.6.2 bccsp\opts.go
 ###四
-====
+----------------------------
 2  common
 2.1 common\crypto
 2.1.1 common\crypto\tlsgen\ca.go
@@ -66,16 +66,16 @@ core/peer 文件夹内有1个文件需要修改。
 3.2.6 core\comm\util.go
 3.3 core/peer
 3.3.1 core\peer\config.go
-=======
+----------------------------------
 4 gossip
 4.1 gossip/comm
 4.1.1 gossip\comm\comm_impl.go
 4.1.2 gossip\comm\crypto.go
-===
+----------------------------------
 5 idemix
 5.1 idemix\revocation_authority.go
 5.2 idemix\signature.go
-==
+------------------------------------
 6 msp
 6.1 msp\cert.go
 6.2 msp\identities.go
@@ -83,13 +83,13 @@ core/peer 文件夹内有1个文件需要修改。
 6.4 msp\mspimplsetup.go
 6.5 msp\mspimplvalidate.go
 
-===
+---------------------------------------
 7 orderer
 7.1 orderer\common\cluster\connections.go
 7.2 orderer\consensus\kafka\config.go
 7.3 fabric/orderer/common/cluster/util.go
 
-===
+---------------------------------------
 8 peer 
 8.1 peer/chaincode
 8.1.1 peer\chaincode\common.go
@@ -97,7 +97,7 @@ core/peer 文件夹内有1个文件需要修改。
 8.2.1 peer\common\common.go
 8.2.2 peer\common\ordererclient.go
 8.2.3 peer\common\peerclient.go
-==
+---------------------------------------
 9 vendor
 9.1 vendor\github.com\Shopify\sarama\broker.go
 9.2 vendor\github.com\Shopify\sarama\config.go
