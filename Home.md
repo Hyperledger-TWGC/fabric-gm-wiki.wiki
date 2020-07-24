@@ -9,4 +9,6 @@ Welcome to the fabric-gm wiki!
 - [会议信息](./每周例会信息)
 - [项目路线](./项目路线)
 - 项目相关方需求边界收集
-  - wip...
+  - [Fabric Maintainer]
+  - [TWGC]
+  - [区块链厂商和用户]
