@@ -8,6 +8,7 @@
 - 同济基础库组
 - 等待认领
   - 调查X509在其他语言java，c++是否有非switch实现。如 milagro的golang版本, bouncy castle的golang版本
+    - 桂军：java部分调研
   - 分组志愿者招募微信post
 ```
 国密项目招募贡献者
