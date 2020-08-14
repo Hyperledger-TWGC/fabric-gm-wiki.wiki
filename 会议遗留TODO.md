@@ -1,5 +1,4 @@
 - Fabric组
-  - 检查接口https://github.com/zhigui-projects/gm-crypto/blob/13ea42f5b80cf508c4a599b4233f48742aefa54a/x509/x509.go#L18
   - hashingAlgorithm reply
 - 北大基础库组
   - 补充实现SKF， SDK Golang API，正在评估工作量
