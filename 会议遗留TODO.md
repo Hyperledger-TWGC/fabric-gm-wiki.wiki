@@ -8,7 +8,7 @@
 - 等待认领
   - 调查X509在其他语言java，c++是否有非switch实现。如 milagro的golang版本, bouncy castle的golang版本
     - 桂军：java部分调研
-  - 分组志愿者招募微信post
+  - 分组志愿者招募
 ```
 国密项目招募贡献者
 经过一个多月的讨论和工作细化，TWGC下属的Fabrci国密改造小组现在将志愿工作进行划分，即将进入代码编写阶段。
