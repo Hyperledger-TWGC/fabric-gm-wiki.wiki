@@ -9,4 +9,6 @@ golang-sdk
 - [fabric-go-sdk-gm](https://github.com/bolenzhang/fabric-go-sdk-gm)
     - 基于tjfoc，单证书TLS，测试于1.4.1， 1.4.2， 1.4.7
 
-欢迎大家补充。
+多语言基础库
+- nodejs: https://github.com/Hyperledger-TWGC/node-gm
+- java: https://github.com/Hyperledger-TWGC/java-gm
