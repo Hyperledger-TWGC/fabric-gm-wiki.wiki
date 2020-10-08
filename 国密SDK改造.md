@@ -4,6 +4,9 @@
 
 Java-sdk
 - 参考SM的java实现《聚龙链》：https://github.com/JulongChain/julongchain-csp-sdt
+- design：
+- Plan A：做一个Fork，然后实现Crypto*.java
+- Plan B: Reflect class.forname, java-gm -> jar
 
 golang-sdk
 - [fabric-go-sdk-gm](https://github.com/bolenzhang/fabric-go-sdk-gm)
