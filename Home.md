@@ -12,7 +12,7 @@ Welcome to the fabric-gm wiki!
     - [Fabric Maintainer](./Fabric主干维护者观点收集)
     - [TWGC](./TWGC观点收集)
     - [区块链厂商和用户](./区块链用户观点收集)
-
+- [意向贡献者](./意向志愿者名单)
 ### 备注
 OID定义
 ```
