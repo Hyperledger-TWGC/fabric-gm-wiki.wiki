@@ -14,7 +14,5 @@ Welcome to the fabric-gm wiki!
     - [区块链厂商和用户](./区块链用户观点收集)
 - [意向贡献者](./意向志愿者名单)
 ### 备注
-OID定义
-```
-1.2.156.10197.1.501 SM2Sign-with-SM3
-```
+- 指定使用的OID`1.2.156.10197.1.501 SM2Sign-with-SM3`
+- Alipay团队的TLS 1.3国密支持IETF提案 `https://github.com/alipay/tls13-sm-spec#chinese-algorithm-standards`
