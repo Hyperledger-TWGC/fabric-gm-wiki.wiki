@@ -17,4 +17,4 @@ Welcome to the fabric-gm wiki!
 - 指定使用的OID`1.2.156.10197.1.501 SM2Sign-with-SM3`
 - SM2Engine统一使用C1C3C2模式
 - 给IETF的TLS 1.3国密支持[提案](https://github.com/alipay/tls13-sm-spec#chinese-algorithm-standards), by @alipay  
-- TWGC [解析《金融分布式账本技术安全规范》Beta](https://docs.qq.com/doc/DV1VMenFiQXBpeFZK)
+- TWGC [解析《金融分布式账本技术安全规范》](https://github.com/Hyperledger-TWGC/fabric-evaluation-JRT0184)
