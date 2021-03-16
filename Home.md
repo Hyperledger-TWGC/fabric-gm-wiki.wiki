@@ -18,3 +18,4 @@ Welcome to the fabric-gm wiki!
 - SM2Engine统一使用C1C3C2模式
 - 给IETF的TLS 1.3国密支持[提案](https://github.com/alipay/tls13-sm-spec#chinese-algorithm-standards), by @alipay  
 - TWGC [解析《金融分布式账本技术安全规范》](https://github.com/Hyperledger-TWGC/fabric-evaluation-JRT0184)
+- TWGC Github 当中国密相关项目标识为`gm`
