@@ -19,3 +19,4 @@ Welcome to the fabric-gm wiki!
 - 给IETF的TLS 1.3国密支持[提案](https://github.com/alipay/tls13-sm-spec#chinese-algorithm-standards), by @alipay  
 - TWGC [解析《金融分布式账本技术安全规范》](https://github.com/Hyperledger-TWGC/fabric-evaluation-JRT0184)
 - TWGC Github 当中国密相关项目标识为`gm`
+- CFCA签发的证书本身会携带根证书并形成证书链，Go标准库没有没有生成证书链的功能，只有读取证书链的功能
